@@ -1,5 +1,15 @@
 [
   {
+    "module_name": "ActionCastRecastReduction",
+    "title": "技能咏唱与复唱缩减",
+    "aliases": [],
+    "titles": {
+      "en-US": "Action Cast & Recast Reduction",
+      "ja": "詠唱・リキャスト時間短縮",
+      "ko": "시전 및 재사용 대기시간 단축"
+    }
+  },
+  {
     "module_name": "AetheryteModelReplacement",
     "title": "以太之光模型替换",
     "aliases": [],

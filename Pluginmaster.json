@@ -5,7 +5,7 @@
         "Description":  "平时查资料少切几个窗口，传送和整理物品时少绕几步。雇员探险这类重复操作，就交给 Omni！",
         "Punchline":  "日常小工具，包含信息查询、界面优化和自动化等功能。",
         "InternalName":  "OmniToolbox",
-        "AssemblyVersion":  "1.2.1.2",
+        "AssemblyVersion":  "1.2.1.3",
         "RepoUrl":  "https://github.com/YouShux/OmniToolbox",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
@@ -27,11 +27,11 @@
                  ],
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadLinkInstall":  "https://media.githubusercontent.com/media/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Omni%20Toolbox.1.2.1.2.fc337fe243327826a643f96af83976cc8acc93a2053f213d9b5082db6577fbb9.zip",
-        "DownloadLinkUpdate":  "https://media.githubusercontent.com/media/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Omni%20Toolbox.1.2.1.2.fc337fe243327826a643f96af83976cc8acc93a2053f213d9b5082db6577fbb9.zip",
+        "DownloadLinkInstall":  "https://media.githubusercontent.com/media/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Omni%20Toolbox.1.2.1.3.eef13d59881dd8f3fa127624609b9c2ef85ae3681977bbac2050dca8b713a7a7.zip",
+        "DownloadLinkUpdate":  "https://media.githubusercontent.com/media/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Omni%20Toolbox.1.2.1.3.eef13d59881dd8f3fa127624609b9c2ef85ae3681977bbac2050dca8b713a7a7.zip",
         "Changelog":  "",
           
-        "LastUpdate":  20261127
+        "LastUpdate":  20261129
     },
     {
         "Author":  "YouShu",
