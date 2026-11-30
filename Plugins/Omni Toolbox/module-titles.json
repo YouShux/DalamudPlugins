@@ -60,6 +60,16 @@
     }
   },
   {
+    "module_name": "AutoAntiKnockback",
+    "title": "自动防击退",
+    "aliases": [],
+    "titles": {
+      "en-US": "Auto Anti-Knockback",
+      "ja": "自動ノックバック防止",
+      "ko": "자동 넉백 방지"
+    }
+  },
+  {
     "module_name": "AutoBoboFarm",
     "title": "自动波波刷赞",
     "aliases": [],
@@ -160,6 +170,16 @@
     }
   },
   {
+    "module_name": "AutoHandlePartyInvite",
+    "title": "自动处理组队邀请",
+    "aliases": [],
+    "titles": {
+      "en-US": "Auto Handle Party Invites",
+      "ja": "パーティ勧誘の自動処理",
+      "ko": "파티 초대 자동 처리"
+    }
+  },
+  {
     "module_name": "AutoHideModel",
     "title": "自动隐藏模型/特效",
     "aliases": [],
@@ -227,6 +247,16 @@
       "en-US": "Automatic Materia Extraction",
       "ja": "マテリアの自動精製",
       "ko": "마테리아 자동 정제"
+    }
+  },
+  {
+    "module_name": "AutoMerchantsTale",
+    "title": "自动深读商客奇谭",
+    "aliases": [],
+    "titles": {
+      "en-US": "Advanced Merchant’s Tale Automation",
+      "ja": "深層商客奇譚の自動攻略",
+      "ko": "상급 상인의 이야기 자동 공략"
     }
   },
   {
@@ -397,6 +427,16 @@
       "en-US": "Auto Use Unregistered Items",
       "ja": "未修得アイテムの自動使用",
       "ko": "미등록 아이템 자동 사용"
+    }
+  },
+  {
+    "module_name": "AutoUseVariantAction",
+    "title": "自动使用多变技能",
+    "aliases": [],
+    "titles": {
+      "en-US": "Auto Use Variant Actions",
+      "ja": "ヴァリアントアクション自動使用",
+      "ko": "변형 액션 자동 사용"
     }
   },
   {
