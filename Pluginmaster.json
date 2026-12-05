@@ -27,8 +27,9 @@
                  ],
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadLinkInstall":  "https://media.githubusercontent.com/media/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Omni%20Toolbox.1.2.1.5.5ea4981302065bea794b61e85da9bd4402b1c622a3143cf2fd5f8cdf64c64fcb.zip",
-        "DownloadLinkUpdate":  "https://media.githubusercontent.com/media/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Omni%20Toolbox.1.2.1.5.5ea4981302065bea794b61e85da9bd4402b1c622a3143cf2fd5f8cdf64c64fcb.zip",
+        "DownloadLinkInstall":  "https://media.githubusercontent.com/media/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Omni%20Toolbox.zip",
+        "DownloadLinkUpdate":  "https://media.githubusercontent.com/media/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Omni%20Toolbox.zip",
+        "SHA256":  "5ea4981302065bea794b61e85da9bd4402b1c622a3143cf2fd5f8cdf64c64fcb",
         "Changelog":  "",
           
         "LastUpdate":  20261203
