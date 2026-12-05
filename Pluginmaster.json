@@ -9,12 +9,9 @@
         "RepoUrl":  "https://github.com/YouShux/OmniToolbox",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
-        "IconUrl":  "https://raw.githubusercontent.com/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Resources/%E5%9B%BE%E6%A0%87.png",
+        "IconUrl":  "https://dalamud.youshuomni.com/icons/omni.png",
         "ImageUrls":  [
-                          "https://raw.githubusercontent.com/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Resources/%E5%8A%9F%E8%83%BD%E5%9B%BE(1).png",
-                          "https://raw.githubusercontent.com/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Resources/%E5%8A%9F%E8%83%BD%E5%9B%BE(2).png",
-                          "https://raw.githubusercontent.com/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Resources/%E5%8A%9F%E8%83%BD%E5%9B%BE(3).png",
-                          "https://raw.githubusercontent.com/YouShux/DalamudPlugins/main/Plugins/Omni%20Toolbox/Resources/%E5%8A%9F%E8%83%BD%E5%9B%BE(4).png"
+
                       ],
         "Tags":  [
                      "Market",
@@ -44,7 +41,7 @@
         "RepoUrl":  "https://github.com/YouShux/Macro-Redirection",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
-        "IconUrl":  "https://raw.githubusercontent.com/YouShux/DalamudPlugins/main/Plugins/Macro%20Redirection/cursor_hr1.png",
+        "IconUrl":  "https://dalamud.youshuomni.com/icons/macro-redirection.png",
         "ImageUrls":  [
 
                       ],
@@ -153,7 +150,7 @@
         "RepoUrl":  "https://github.com/YouShux/DalamudMCP",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
-        "IconUrl":  "https://raw.githubusercontent.com/YouShux/DalamudMCP/main/images/icon.png",
+        "IconUrl":  "https://dalamud.youshuomni.com/icons/dalamudmcp.png",
         "LoadRequiredState":  0,
         "LoadSync":  false,
         "CanUnloadAsync":  false,
