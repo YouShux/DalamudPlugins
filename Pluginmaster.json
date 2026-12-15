@@ -5,7 +5,7 @@
         "Description":  "平时查资料少切几个窗口，传送和整理物品时少绕几步。雇员探险这类重复操作，就交给 Omni！",
         "Punchline":  "日常小工具，包含信息查询、界面优化和自动化等功能。",
         "InternalName":  "OmniToolbox",
-        "AssemblyVersion":  "1.2.1.9",
+        "AssemblyVersion":  "1.2.2.0",
         "RepoUrl":  "https://github.com/YouShux/OmniToolbox",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
@@ -26,10 +26,10 @@
         "IsTestingExclusive":  false,
         "DownloadLinkInstall":  "https://dalamud.youshuomni.com/Omni%20Toolbox.zip",
         "DownloadLinkUpdate":  "https://dalamud.youshuomni.com/Omni%20Toolbox.zip",
-        "SHA256":  "af659c1cdea8df3e726c06bb1091d114880203e3c6bd4a5507e4fa29c64ce797",
+        "SHA256":  "14a2507724e34f25ab3d534ae78eb356b65e2285f5ffdf8716ef31f80d7a91ff",
         "Changelog":  "",
           
-        "LastUpdate":  20261210
+        "LastUpdate":  20261216
     },
     {
         "Author":  "YouShu",
