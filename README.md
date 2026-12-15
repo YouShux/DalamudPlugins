@@ -2,7 +2,7 @@
 
 ## 卫月库链接
 
-https://raw.githubusercontent.com/YouShux/DalamudPlugins/main/Pluginmaster.json
+https://dalamud.youshuomni.com/Pluginmaster.json
 
 ## 反馈频道
 
