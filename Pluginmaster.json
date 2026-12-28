@@ -2,8 +2,8 @@
         {
         "Author":  "YouShu",
         "Name":  "Omni Toolbox",
-        "Description":  "平时查资料少切几个窗口，传送和整理物品时少绕几步。雇员探险这类重复操作，就交给 Omni！",
-        "Punchline":  "日常小工具，包含信息查询、界面优化和自动化等功能。",
+        "Description":  "不用在网页和十几个插件之间来回切换。\n从查资料、管资产、改原生界面，到战斗辅助、传送减负、性能调优和常见自动化，需要哪项开哪项。",
+        "Punchline":  "涵盖物品查询与收集、原生界面增强、战斗辅助与日常自动化的多功能插件。",
         "InternalName":  "OmniToolbox",
         "AssemblyVersion":  "1.2.3.2",
         "RepoUrl":  "https://github.com/YouShux/OmniToolbox",
@@ -13,14 +13,20 @@
         "ImageUrls":  [
 
                       ],
+        "CategoryTags":  [
+                             "utility",
+                             "ui",
+                             "inventory",
+                             "jobs"
+                         ],
         "Tags":  [
-                     "Market",
-                     "Price",
-                     "Inventory",
-                     "Vendor",
-                     "Preview",
-                     "Tool",
-                     "Teleport"
+                     "实用工具",
+                     "界面增强",
+                     "物品与背包",
+                     "市场查询",
+                     "传送",
+                     "战斗辅助",
+                     "日常自动化"
                  ],
         "IsHide":  false,
         "IsTestingExclusive":  false,
