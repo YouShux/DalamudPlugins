@@ -5,7 +5,7 @@
         "Description":  "不用在网页和十几个插件之间来回切换。\n从查资料、管资产、改原生界面，到战斗辅助、传送减负、性能调优和常见自动化，需要哪项开哪项。",
         "Punchline":  "涵盖物品查询与收集、原生界面增强、战斗辅助与日常自动化的多功能插件。",
         "InternalName":  "OmniToolbox",
-        "AssemblyVersion":  "1.2.3.2",
+        "AssemblyVersion":  "1.2.3.3",
         "RepoUrl":  "https://github.com/YouShux/OmniToolbox",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
@@ -32,10 +32,10 @@
         "IsTestingExclusive":  false,
         "DownloadLinkInstall":  "https://dalamud.youshuomni.com/Omni%20Toolbox.zip",
         "DownloadLinkUpdate":  "https://dalamud.youshuomni.com/Omni%20Toolbox.zip",
-        "SHA256":  "73c275bbea1e3cf4d271f19be7f423cf93a56d5f7aaa81e579f7e203274cf923",
+        "SHA256":  "e1e56cae826faf6734f74a3f94aae3d6ffc6d5c9388091f277de244bc7dcfe4f",
         "Changelog":  "",
           
-        "LastUpdate":  20261228
+        "LastUpdate":  20261229
     },
     {
         "Author":  "YouShu",
