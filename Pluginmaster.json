@@ -124,10 +124,10 @@
     {
         "Author":  "Herculezz, erdelf, YouShu",
         "Name":  "AutoDuty CN",
-        "Description":  "自动排队、运行副本并循环执行。需要 BossMod Reborn、vnavmesh CN 和战斗循环插件。",
+        "Description":  "自动排队、运行副本并循环执行。需要 BossMod Reborn、Navex、OmniToolbox 和战斗循环插件。",
         "Punchline":  "自动排本与副本导航（仅支持在线安装）",
         "InternalName":  "AutoDuty",
-          "AssemblyVersion":  "0.0.0.2",
+        "AssemblyVersion":  "0.0.0.3",
         "MinimumDalamudVersion":  "15.0.0.0",
         "RepoUrl":  "https://github.com/YouShux/AutoDuty",
         "ApplicableVersion":  "any",
@@ -142,9 +142,9 @@
         "IsTestingExclusive":  false,
         "DownloadLinkInstall":  "https://dalamud.youshuomni.com/AutoDuty.zip",
         "DownloadLinkUpdate":  "https://dalamud.youshuomni.com/AutoDuty.zip",
-        "SHA256":  "a18b7ecdeac2876084f8a2914881daf2d97e507014ca587c8ecce75a75d5b952",
-          "Changelog":  "补全简体中文界面、动作名称与运行提示；按职责整理副本执行和设置界面；保留在线安装限制。",
-          "LastUpdate":  20261120
+        "SHA256":  "f088637ec4941294a5974d370fab6bcbf32d56c6b2010d72a95c6f940348c074",
+        "Changelog":  "统一改用 Navex 寻路；修理、精制魔晶石、军票上交、雇员收菜、清包、推荐换装、开箱与传送改由 OmniToolbox 直接承接；修复 Boss 误选自身、路点骤停与未完本提前退本；新增多职业自动练级队列、练级自动购商装与副本内实时路径编辑；同步上游副本路径、整组分解及斗兽奇弈禁用项出售更新。",
+        "LastUpdate":  20261229
     },
     {
         "Author":  "YouShu",
